@@ -1,0 +1,21 @@
+{
+    "groups":{
+        "name": "",
+        "joining_link": "",
+        "members": "",
+        "description": ""
+    },
+    "channels":{
+        "name": "",
+        "subscriber":"",
+        "joining_link": "",
+        "description": ""
+    },
+    "contacts":{
+        "name": "",
+        "telegram_id": "",
+        "bio": "",
+        "socials": "",
+        "common_groups": []
+    }
+}
