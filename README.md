@@ -1,6 +1,6 @@
 # Telegram Sorter
 
-A Chrome extension that scans your Telegram Web chats and exports contacts, groups, and channels to an Excel file.
+A Chrome extension that scans your Telegram Web chats and exports contacts, groups, and channels to an Excel file. This works on Telegram web[Telegram web](https://www.web.telegram.org/k/)
 
 ## What it collects
 
